@@ -72,7 +72,7 @@ bx1@android:~$
             setHintTextColor(Color.GRAY)
             setTextColor(green)
             textSize = 16f
-            singleLine = true
+            setSingleLine(true)
             setBackgroundColor(Color.rgb(20, 30, 20))
         }
 
